@@ -1,0 +1,213 @@
+{
+  "reviews": [
+    {
+      "k": 4,
+      "coverage": 0.625,
+      "missing_ratio": 0.3632,
+      "acc_mean": 0.7576,
+      "acc_std": 0.1043,
+      "acc_complete_mean": 0.8484,
+      "acc_missing_mean": 0.5985,
+      "n_missing_pool": 523,
+      "vocab_size": 14.9,
+      "leaves": 3.1
+    },
+    {
+      "k": 6,
+      "coverage": 0.75,
+      "missing_ratio": 0.2125,
+      "acc_mean": 0.7896,
+      "acc_std": 0.0821,
+      "acc_complete_mean": 0.8342,
+      "acc_missing_mean": 0.6242,
+      "n_missing_pool": 306,
+      "vocab_size": 16.8,
+      "leaves": 3.7
+    },
+    {
+      "k": 8,
+      "coverage": 0.7847,
+      "missing_ratio": 0.175,
+      "acc_mean": 0.8382,
+      "acc_std": 0.0922,
+      "acc_complete_mean": 0.8771,
+      "acc_missing_mean": 0.6548,
+      "n_missing_pool": 252,
+      "vocab_size": 17.2,
+      "leaves": 4.2
+    },
+    {
+      "k": 10,
+      "coverage": 0.8472,
+      "missing_ratio": 0.1132,
+      "acc_mean": 0.8576,
+      "acc_std": 0.0756,
+      "acc_complete_mean": 0.888,
+      "acc_missing_mean": 0.6196,
+      "n_missing_pool": 163,
+      "vocab_size": 18.2,
+      "leaves": 4.7
+    },
+    {
+      "k": 12,
+      "coverage": 0.875,
+      "missing_ratio": 0.0889,
+      "acc_mean": 0.8861,
+      "acc_std": 0.0746,
+      "acc_complete_mean": 0.9002,
+      "acc_missing_mean": 0.7422,
+      "n_missing_pool": 128,
+      "vocab_size": 18.5,
+      "leaves": 4.7
+    },
+    {
+      "k": 16,
+      "coverage": 0.8889,
+      "missing_ratio": 0.0826,
+      "acc_mean": 0.9187,
+      "acc_std": 0.0593,
+      "acc_complete_mean": 0.9311,
+      "acc_missing_mean": 0.7815,
+      "n_missing_pool": 119,
+      "vocab_size": 18.7,
+      "leaves": 4.9
+    },
+    {
+      "k": 20,
+      "coverage": 0.8819,
+      "missing_ratio": 0.0882,
+      "acc_mean": 0.9396,
+      "acc_std": 0.0153,
+      "acc_complete_mean": 0.9535,
+      "acc_missing_mean": 0.7953,
+      "n_missing_pool": 127,
+      "vocab_size": 18.6,
+      "leaves": 4.9
+    },
+    {
+      "k": 30,
+      "coverage": 0.9722,
+      "missing_ratio": 0.0229,
+      "acc_mean": 0.9375,
+      "acc_std": 0.0134,
+      "acc_complete_mean": 0.936,
+      "acc_missing_mean": null,
+      "n_missing_pool": 33,
+      "vocab_size": 19.7,
+      "leaves": 5
+    },
+    {
+      "k": 40,
+      "coverage": 0.9861,
+      "missing_ratio": 0.0104,
+      "acc_mean": 0.9424,
+      "acc_std": 0.0086,
+      "acc_complete_mean": 0.9425,
+      "acc_missing_mean": null,
+      "n_missing_pool": 15,
+      "vocab_size": 19.8,
+      "leaves": 5
+    },
+    {
+      "k": 60,
+      "coverage": 1.0,
+      "missing_ratio": 0.0,
+      "acc_mean": 0.95,
+      "acc_std": 0.0,
+      "acc_complete_mean": 0.95,
+      "acc_missing_mean": null,
+      "n_missing_pool": 0,
+      "vocab_size": 20,
+      "leaves": 5
+    }
+  ],
+  "case": {
+    "k": 8,
+    "seed": 42,
+    "vocab_size": 16,
+    "used_words": [
+      "动人",
+      "单调",
+      "幽默",
+      "精彩"
+    ],
+    "unseen_emo": [
+      "冗长",
+      "拖沓",
+      "新颖",
+      "流畅"
+    ],
+    "acc": 0.9,
+    "missing_ratio": 0.3333,
+    "wrong_missing": 9,
+    "n_missing": 40,
+    "examples": [
+      {
+        "words": "流畅 导演 故事",
+        "true": "正面",
+        "pred": "负面",
+        "unseen_in_sample": [
+          "流畅"
+        ]
+      },
+      {
+        "words": "深刻 新颖 剧情 演员 故事",
+        "true": "正面",
+        "pred": "负面",
+        "unseen_in_sample": [
+          "新颖"
+        ]
+      },
+      {
+        "words": "画面 结尾 新颖 流畅 配乐",
+        "true": "正面",
+        "pred": "负面",
+        "unseen_in_sample": [
+          "新颖",
+          "流畅"
+        ]
+      }
+    ]
+  },
+  "life": [
+    {
+      "name": "完整训练集",
+      "n_train": 84,
+      "overall": 0.9722,
+      "subset_label": "含「小雨」的测试样本（15 条）",
+      "subset": 1.0,
+      "other": 0.9524
+    },
+    {
+      "name": "训练集剔除「小雨」",
+      "n_train": 64,
+      "overall": 0.6944,
+      "subset_label": "含「小雨」的测试样本（15 条）",
+      "subset": 0.3333,
+      "other": 0.9524
+    }
+  ],
+  "life_aqi": {
+    "n_train": 65,
+    "overall": 0.9722,
+    "subset_label": "AQI>110 的测试样本（5 条）",
+    "subset": 0.8,
+    "other": 1.0,
+    "base_subset": 1.0,
+    "n_subset": 5
+  },
+  "life_meta": {
+    "rain_pred_dist": {
+      "否": 5,
+      "是": 10
+    },
+    "n_rain_test": 15,
+    "base_acc": 0.9722,
+    "root_no_rain": "气温",
+    "gains_no_rain": {
+      "天气": 0.0016,
+      "气温": 0.4306,
+      "空气质量AQI": 0.2896
+    }
+  }
+}

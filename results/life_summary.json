@@ -1,0 +1,74 @@
+{
+  "n_train": 84,
+  "n_test": 36,
+  "yes": 64,
+  "no": 56,
+  "max_depth": 3,
+  "min_samples_leaf": 4,
+  "entropy_train": 0.9963,
+  "root_feature": "天气",
+  "root_gain": 0.329,
+  "acc_train": 0.9524,
+  "acc_test": 0.9722,
+  "cv_mean": 0.9583,
+  "cv_std": 0.0374,
+  "tree_stats": {
+    "nodes": 14,
+    "leaves": 8,
+    "depth": 3
+  },
+  "confusion": [
+    [
+      18,
+      1
+    ],
+    [
+      0,
+      17
+    ]
+  ],
+  "labels": [
+    "是",
+    "否"
+  ],
+  "gain_items": [
+    {
+      "feature": "天气",
+      "feature_cn": "天气",
+      "gain": 0.329,
+      "threshold": null
+    },
+    {
+      "feature": "气温",
+      "feature_cn": "气温",
+      "gain": 0.3058,
+      "threshold": 30.5
+    },
+    {
+      "feature": "空气质量AQI",
+      "feature_cn": "空气质量AQI",
+      "gain": 0.1953,
+      "threshold": 120.0
+    }
+  ],
+  "predictions": [
+    {
+      "name": "周日傍晚",
+      "desc": "晴，22℃，AQI 68",
+      "pred": "是",
+      "conf": 1.0
+    },
+    {
+      "name": "周日上午",
+      "desc": "多云，16℃，AQI 135",
+      "pred": "否",
+      "conf": 0.75
+    },
+    {
+      "name": "雨天午后",
+      "desc": "小雨，20℃，AQI 40",
+      "pred": "否",
+      "conf": 1.0
+    }
+  ]
+}

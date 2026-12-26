@@ -1,0 +1,163 @@
+{
+  "n_train": 105,
+  "n_test": 45,
+  "entropy_train": 1.585,
+  "root_feature": "petal_length",
+  "root_gain": 0.9183,
+  "acc_train": 0.9619,
+  "acc_test": 0.9333,
+  "cv_mean": 0.9467,
+  "cv_std": 0.0163,
+  "tree_stats": {
+    "nodes": 9,
+    "leaves": 5,
+    "depth": 3
+  },
+  "confusion": [
+    [
+      15,
+      0,
+      0
+    ],
+    [
+      0,
+      15,
+      0
+    ],
+    [
+      0,
+      3,
+      12
+    ]
+  ],
+  "labels": [
+    "setosa",
+    "versicolor",
+    "virginica"
+  ],
+  "sklearn_acc": 0.9333333333333333,
+  "sklearn_agree": 1.0,
+  "gain_items": [
+    {
+      "feature": "sepal_length",
+      "feature_cn": "花萼长度",
+      "gain": 0.5595,
+      "threshold": 5.55
+    },
+    {
+      "feature": "sepal_width",
+      "feature_cn": "花萼宽度",
+      "gain": 0.2961,
+      "threshold": 3.1500000000000004
+    },
+    {
+      "feature": "petal_length",
+      "feature_cn": "花瓣长度",
+      "gain": 0.9183,
+      "threshold": 2.45
+    },
+    {
+      "feature": "petal_width",
+      "feature_cn": "花瓣宽度",
+      "gain": 0.9183,
+      "threshold": 0.8
+    }
+  ],
+  "depth_rows": [
+    {
+      "depth": 1,
+      "train_acc": 0.6667,
+      "test_acc": 0.6667
+    },
+    {
+      "depth": 2,
+      "train_acc": 0.9619,
+      "test_acc": 0.9333
+    },
+    {
+      "depth": 3,
+      "train_acc": 0.9619,
+      "test_acc": 0.9333
+    },
+    {
+      "depth": 4,
+      "train_acc": 0.9905,
+      "test_acc": 0.9556
+    },
+    {
+      "depth": 5,
+      "train_acc": 1.0,
+      "test_acc": 0.9556
+    },
+    {
+      "depth": 6,
+      "train_acc": 1.0,
+      "test_acc": 0.9556
+    }
+  ],
+  "comparisons": [
+    {
+      "criterion": "ID3（信息增益）",
+      "max_depth": 2,
+      "leaves": 3,
+      "train_acc": 0.9619,
+      "test_acc": 0.9333
+    },
+    {
+      "criterion": "ID3（信息增益）",
+      "max_depth": 3,
+      "leaves": 5,
+      "train_acc": 0.9619,
+      "test_acc": 0.9333
+    },
+    {
+      "criterion": "ID3（信息增益）",
+      "max_depth": null,
+      "leaves": 8,
+      "train_acc": 1.0,
+      "test_acc": 0.9556
+    },
+    {
+      "criterion": "C4.5（信息增益率）",
+      "max_depth": 2,
+      "leaves": 3,
+      "train_acc": 0.9524,
+      "test_acc": 0.9556
+    },
+    {
+      "criterion": "C4.5（信息增益率）",
+      "max_depth": 3,
+      "leaves": 4,
+      "train_acc": 0.9619,
+      "test_acc": 0.9556
+    },
+    {
+      "criterion": "C4.5（信息增益率）",
+      "max_depth": null,
+      "leaves": 9,
+      "train_acc": 1.0,
+      "test_acc": 0.9333
+    },
+    {
+      "criterion": "CART（Gini 指数）",
+      "max_depth": 2,
+      "leaves": 3,
+      "train_acc": 0.9619,
+      "test_acc": 0.9333
+    },
+    {
+      "criterion": "CART（Gini 指数）",
+      "max_depth": 3,
+      "leaves": 5,
+      "train_acc": 0.9619,
+      "test_acc": 0.9333
+    },
+    {
+      "criterion": "CART（Gini 指数）",
+      "max_depth": null,
+      "leaves": 8,
+      "train_acc": 1.0,
+      "test_acc": 0.9556
+    }
+  ]
+}
